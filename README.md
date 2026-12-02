@@ -17,15 +17,11 @@
 
 </div>
 
-## 📖 About The Project / درباره پروژه
+## 📖 About The Project
 
 This project is a modern landing page for a **Veterinary Clinic**, focusing on clean layout, responsive design, and intuitive user experience for pet owners to explore services, book appointments, and learn about pet healthcare.
 
-این پروژه یک وب‌سایت مدرن و واکنش‌گرا (Responsive) برای معرفی خدمات یک **کلینیک دامپزشکی** است که با تمرکز بر چیدمان تمیز، جلوه‌های بصری زیبا و تجربه کاربری ساده طراحی شده است.
-
----
-
-## ✨ Features / ویژگی‌ها
+## ✨ Features
 
 - 📱 **Fully Responsive:** Looks great on mobile, tablet, and desktop.
 - 🎨 **Modern UI/UX:** Warm and friendly color scheme suitable for animal care.
@@ -34,7 +30,7 @@ This project is a modern landing page for a **Veterinary Clinic**, focusing on c
 
 ---
 
-## 🛠️ Built With / تکنولوژی‌های استفاده‌شده
+## 🛠️ Built With 
 
 - **HTML5** — Semantic layout & structure
 - **CSS3** — Custom styling, Flexbox/Grid, and modern hover effects
@@ -43,7 +39,7 @@ This project is a modern landing page for a **Veterinary Clinic**, focusing on c
 
 ---
 
-## 📂 Project Structure / ساختار فایل‌ها
+## 📂 Project Structure 
 ```text
 veterinary-clinic/
 │
